@@ -40,6 +40,6 @@ Uma saída recusada pode reduzir cobertura. Uma citação correta não prova o r
 
 ## Inferência real
 
-Não concluída nesta entrega. O relatório e os números de IA continuam em aberto. Transporte simulado não é modelo real; pesos e dossiês não são embalados na demo.
+Concluída em 04/12/2026 em ambiente Ollama local. O [relatório privado](avaliacao-aluguel-privada.md) discrimina os quatro braços nos mesmos 88 casos e separa as regras da IA. A CI exige as quatro capturas completas e executa sua reprodução offline. Não chama Ollama, não baixa pesos, não mede novas latências. Sem publicação externa antes da revisão de 20 casos.
 
 Veja [regressão de escopo](regressao-de-escopo.md) para contagens separadas de falso positivo e falso negativo, em unidades caso–rótulo, e recusas em unidades de caso.

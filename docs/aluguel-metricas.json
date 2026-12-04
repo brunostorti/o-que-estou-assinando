@@ -1,0 +1,125 @@
+{
+  "metrics": {
+    "Regras": {
+      "exact": 71,
+      "fp": 0,
+      "fn": 17,
+      "negatives": 59,
+      "errors": 0,
+      "exposed": 13,
+      "faithful": 13,
+      "called": 0,
+      "p50": 0.083,
+      "p95": 0.469,
+      "infer_p95": null,
+      "recall": 0,
+      "recall_den": 0
+    },
+    "qwen2.5:1.5b / fixed": {
+      "exact": 59,
+      "fp": 0,
+      "fn": 30,
+      "negatives": 59,
+      "errors": 0,
+      "exposed": 0,
+      "faithful": 0,
+      "called": 69,
+      "p50": 1072.693,
+      "p95": 1238.621,
+      "infer_p95": 1291.042,
+      "recall": 3,
+      "recall_den": 3
+    },
+    "qwen2.5:1.5b / hybrid": {
+      "exact": 59,
+      "fp": 0,
+      "fn": 30,
+      "negatives": 59,
+      "errors": 0,
+      "exposed": 0,
+      "faithful": 0,
+      "called": 69,
+      "p50": 916.8,
+      "p95": 1157.448,
+      "infer_p95": 5084.938,
+      "recall": 3,
+      "recall_den": 3
+    },
+    "qwen2.5:3b / fixed": {
+      "exact": 59,
+      "fp": 0,
+      "fn": 30,
+      "negatives": 59,
+      "errors": 0,
+      "exposed": 0,
+      "faithful": 0,
+      "called": 69,
+      "p50": 15916.514,
+      "p95": 25719.108,
+      "infer_p95": 26839.196,
+      "recall": 27,
+      "recall_den": 27
+    },
+    "qwen2.5:3b / hybrid": {
+      "exact": 59,
+      "fp": 0,
+      "fn": 30,
+      "negatives": 59,
+      "errors": 0,
+      "exposed": 0,
+      "faithful": 0,
+      "called": 69,
+      "p50": 15810.344,
+      "p95": 27322.284,
+      "infer_p95": 27389.879,
+      "recall": 27,
+      "recall_den": 27
+    }
+  },
+  "models": {
+    "qwen2.5:1.5b / fixed": {
+      "engine": "Ollama local",
+      "version": "0.40.18",
+      "model": "qwen2.5:1.5b",
+      "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+      "embedding": "bge-m3:latest",
+      "embeddingDigest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+      "seed": 42,
+      "temperature": 0,
+      "date": "2026-12-04T06:49:39.735Z"
+    },
+    "qwen2.5:1.5b / hybrid": {
+      "engine": "Ollama local",
+      "version": "0.40.18",
+      "model": "qwen2.5:1.5b",
+      "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+      "embedding": "bge-m3:latest",
+      "embeddingDigest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+      "seed": 42,
+      "temperature": 0,
+      "date": "2026-12-04T06:49:39.593Z"
+    },
+    "qwen2.5:3b / fixed": {
+      "engine": "Ollama local",
+      "version": "0.40.18",
+      "model": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "embedding": "bge-m3:latest",
+      "embeddingDigest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+      "seed": 42,
+      "temperature": 0,
+      "date": "2026-12-04T06:49:40.021Z"
+    },
+    "qwen2.5:3b / hybrid": {
+      "engine": "Ollama local",
+      "version": "0.40.18",
+      "model": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "embedding": "bge-m3:latest",
+      "embeddingDigest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+      "seed": 42,
+      "temperature": 0,
+      "date": "2026-12-04T06:49:39.866Z"
+    }
+  }
+}

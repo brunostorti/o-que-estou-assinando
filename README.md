@@ -42,11 +42,22 @@ No PowerShell: `$env:LEASE_LOCAL_OLLAMA="1"; npm start`. O daemon roda em loopba
 
 - **Desenvolvimento:** 93/93 no recorte estreito (44/44 recusas). Esses casos ajudam a manter o comportamento conhecido, não medem generalização.
 - **Primeira rodada, holdout novo de 88 casos:** 69/88 exatos; 11/29 positivos e 58/59 recusas. O resultado inclui um falso alerta por menção comparativa a seguro de fiança em cláusula sobre seguro de incêndio. O relatório original é [preservado](docs/evidence/v2-holdout-primeira-rodada.json).
-- Foi aplicada uma correção desse falso alerta. A repetição no **mesmo** holdout é só regressão, não um teste novo independente. Os números desta beta são para revisão. [Seleção de 20 exemplos](docs/revisao-20-casos.md).
+- Foi aplicada uma correção desse falso alerta. A repetição no **mesmo** holdout é só regressão, não um teste novo independente. Nessa repetição, 71/88 casos exatos, 0 falsos positivos e 17 falsos negativos por par caso–rótulo. Os números desta beta são para revisão. [Seleção de 20 exemplos](docs/revisao-20-casos.md).
 
 ## Resultados com IA
 
-**Não há avaliação completa de inferência real nesta entrega.** A integração local e o replay offline foram verificados com transporte simulado em testes técnicos. Não use esses testes como métrica de IA nem atribua a ela os números do modo regras.
+Resultados privados, ainda sujeitos à revisão dos 20 casos antes de divulgar números. Ollama local 0.40.18, Qwen 1.5B e 3B, com BGE-M3 no modo híbrido (semente 42, temperatura 0). Mesmo holdout de 88 contratos fictícios, sem ajuste dos prompts entre os quatro braços.
+
+| Modo com IA | Exatos | Falsos positivos | Falsos negativos | Erros técnicos |
+|---|---:|---:|---:|---:|
+| qwen2.5:1.5b / fixed | 59/88 | 0 | 30 | 0 |
+| qwen2.5:1.5b / hybrid | 59/88 | 0 | 30 | 0 |
+| qwen2.5:3b / fixed | 59/88 | 0 | 30 | 0 |
+| qwen2.5:3b / hybrid | 59/88 | 0 | 30 | 0 |
+
+**Regras ficam como padrão.** Os modos com IA não devem decidir se um contrato é seguro: ausência de alerta não comprova segurança. Nenhum braço com IA apresentou alertas, portanto não há denominador para medir a fidelidade dessas respostas. [Relatório privado](docs/avaliacao-aluguel-privada.md) e [tempos por caso](docs/aluguel-por-caso.csv).
+
+A configuração de CI usa `npm test`, eval offline das regras e `npm run eval -- --replay`. O replay recria as classificações a partir dos quatro arquivos de respostas locais em `docs/evidence/`; não roda o modelo novamente nem mede nova latência. O status de cada execução está em [Actions](https://github.com/brunostorti/o-que-estou-assinando/actions/workflows/offline.yml).
 
 ## Escopo, fontes e limites
 
