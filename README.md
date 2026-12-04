@@ -4,6 +4,12 @@ Recebeu um contrato de aluguel e não entendeu a garantia? O piloto confere duas
 
 **É uma beta privada com exemplos fictícios.** Não conclui que o contrato é válido ou inválido. Não resolve todos os tipos de cláusula e não substitui orientação jurídica.
 
+## Como é a demo
+
+![Tela real no navegador com um contrato fictício em modo regras](docs/images/contrato-demo.jpg)
+
+[Ver a tela no celular](docs/images/contrato-mobile.jpg). As capturas mostram o modo regras, com dados fictícios; não são resultado do Ollama.
+
 ## Testar
 
 1. Para a demonstração **sem instalação, offline e sem IA**, abra [demo/index.html](demo/index.html) no navegador (baixe o arquivo, se estiver no GitHub). Clique em **Testar um contrato fictício**.
