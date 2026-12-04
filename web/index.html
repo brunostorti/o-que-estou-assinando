@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Confira cláusulas de um contrato fictício de aluguel com citações da Lei do Inquilinato.">
+<link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script><title>O que estou assinando?</title>
+</head>
+<body><a href="#form" class="skip">Ir para a análise</a>
+<main>
+<header class="top"><div class="mark" aria-hidden="true">§</div><span>Antes da assinatura</span><span class="tag">DEMONSTRAÇÃO LOCAL</span></header>
+<section class="hero">
+ <div><p class="eyebrow">CONTRATO DE ALUGUEL · BRASIL</p><h1>O que estou<br><em>assinando?</em></h1>
+ <p>Antes de pegar as chaves, confira duas dúvidas que podem travar a assinatura: quanto pediram de caução e se exigiram duas garantias. Cada alerta traz a linha exata e a fonte oficial.</p>
+ <button id="sample" type="button">Testar um contrato fictício <span aria-hidden="true">↗</span></button></div>
+ <aside aria-label="Exemplo de resultado"><span class="eyebrow">EXEMPLO</span><p>“...caução em dinheiro equivalente a quatro meses de aluguel.”</p><small>O ponto de atenção vem com a base legal, não com uma promessa de resultado.</small></aside>
+</section>
+<div class="grid">
+ <section class="panel">
+ <p class="eyebrow">01 / CONTRATO</p><h2>O que diz o documento?</h2>
+ <p class="muted">Use o exemplo ou abra um TXT fictício, sem CPF, endereço real, e-mail ou assinatura. A demonstração não aceita PDF.</p>
+ <form id="form">
+ <label>Carregar TXT UTF-8 <input id="file" type="file" accept=".txt,text/plain"></label>
+ <label for="contract">Texto do contrato fictício</label>
+ <textarea id="contract" rows="7" maxlength="12000" required minlength="20" placeholder="Cole o cabeçalho e uma cláusula por linha."></textarea>
+ <label for="question">Qual sua dúvida? <span>(opcional)</span></label>
+ <input id="question" type="text" maxlength="250" placeholder="Ex.: preciso pagar depósito e apresentar fiador?">
+ <label for="date">Data de referência</label><input id="date" type="date" required>
+ <label for="mode">Modo de análise</label><select id="mode"><option value="rules">Só regras · sem modelo</option><option value="hybrid" disabled>Busca híbrida + IA local</option><option value="fixed" disabled>IA com contexto fixo · comparação</option></select>
+ <p id="availability" class="muted">Conferindo modos disponíveis…</p>
+ <button type="submit">Ver os pontos de atenção</button><p id="input-error" role="alert"></p>
+ </form></section>
+ <section class="panel output" id="result" tabindex="-1" aria-labelledby="result-title">
+ <p class="eyebrow">02 / PONTOS DE ATENÇÃO</p><h2 id="result-title">Cláusula, regra, pergunta.</h2>
+ <p id="status" role="status">Carregue o exemplo ou adicione seu TXT fictício.</p>
+ <div id="findings"></div>
+ <details id="draft" hidden><summary>Rascunho com citações · não envia</summary><label class="visually-hidden" for="draft-value">Rascunho, somente leitura</label><textarea id="draft-value" readonly rows="9"></textarea></details>
+ <details id="audit" hidden><summary>Por baixo do capô</summary><p id="model"></p><ol id="trail"></ol><div id="retrieval"></div><p><small>O harness é a bateria de avaliação separada. Ele compara os três modos em casos fictícios. Resultados medidos e limites ficam no README.</small></p></details>
+ </section>
+</div>
+<footer><p>Informação geral. Não substitui consultoria jurídica. Nenhum alerta não significa contrato seguro.</p><p>Fonte principal: <a href="https://www.planalto.gov.br/ccivil_03/leis/l8245compilado.htm">Lei do Inquilinato</a>. <a id="cdc" href="https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2017/2017-03-17_09-38_Codigo-de-Defesa-do-Consumidor-nao-se-aplica-aos-contratos-de-locacao.aspx">Veja por que o CDC não é aplicado automaticamente</a>.</p></footer>
+</main></body></html>

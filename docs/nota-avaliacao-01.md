@@ -1,0 +1,4 @@
+# O que mede a classe sem cartão
+A chave lacrada não distingue “contrato analisável, sem alerta deste recorte” de “sistema se absteve”. Por isso, o campo legado `correct_refusal` é uma medida conjunta: em quantos **casos sem alerta esperado** o sistema emitiu zero alertas e devolveu o estado abstained. Não é taxa isolada de recusa por escopo ou segurança. Fidelidade à fonte também não prova aplicabilidade.
+ 
+Uma próxima chave independente deve separar entrada analisável sem alerta, recusa de escopo e recusa de segurança, e medir as três separadamente. Inclua exemplos fictícios de substituição de garantia com data clara, aditivo ambíguo e pergunta de penhor legal fora do recorte residencial. Não introduza esses itens na suíte atual após observar resultados. [Lei do Inquilinato, arts. 37 e 40](https://www.planalto.gov.br/ccivil_03/leis/l8245compilado.htm).

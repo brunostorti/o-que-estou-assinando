@@ -1,0 +1,1 @@
+{"name":"o-que-estou-assinando","version":"0.1.0","private":true,"type":"module","engines":{"node":">=24"},"scripts":{"demo":"node scripts/make-demo.mjs","start":"node src/server.mjs","test":"node --test","eval":"node scripts/eval.mjs","eval:live":"node scripts/eval.mjs --live"}}

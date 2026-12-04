@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-04T00:26:02.684Z",
+  "fixtureId": "fe4288e5c858d919",
+  "gold": "9ec39d3e56e642766c2ef4f03de1e46396d6bdb6ef71e3ac4b98690c844af1cf",
+  "mode": "rules",
+  "overall": {
+    "cases": 88,
+    "positive": 29,
+    "negative": 59,
+    "accuracy": {
+      "n": 69,
+      "d": 88,
+      "pct": 78.41
+    },
+    "exact_positive": {
+      "n": 11,
+      "d": 29,
+      "pct": 37.93
+    },
+    "correct_refusal": {
+      "n": 58,
+      "d": 59,
+      "pct": 98.31
+    },
+    "source_faithfulness": {
+      "n": 13,
+      "d": 13,
+      "pct": 100
+    },
+    "unsupported_exposure": {
+      "n": 0,
+      "d": 13,
+      "pct": 0
+    },
+    "wrong_label_exposure": {
+      "n": 1,
+      "d": 13,
+      "pct": 7.69
+    },
+    "law_recall_at_10": {
+      "n": 0,
+      "d": 0,
+      "pct": null
+    },
+    "model_unavailable": 0,
+    "blocked_model_proposals": 0,
+    "latency_ms": {
+      "p50": 0.114,
+      "p95": 0.396,
+      "inference_path_p95": null
+    },
+    "model_path_cases": 0,
+    "paid_api_cost_brl": 0,
+    "energy_cost": "não medido"
+  },
+  "mismatches": [
+    {
+      "id": "H2-valor-0",
+      "group": "centavos",
+      "expected": [
+        "caucao_acima"
+      ],
+      "ids": [],
+      "reason": "sem_evidencia"
+    },
+    {
+      "id": "H2-valor-3",
+      "group": "centavos",
+      "expected": [
+        "caucao_acima"
+      ],
+      "ids": [],
+      "reason": "sem_evidencia"
+    },
+    {
+      "id": "H2-valor-4",
+      "group": "centavos",
+      "expected": [
+        "caucao_acima"
+      ],
+      "ids": [],
+      "reason": "sem_evidencia"
+    },
+    {
+      "id": "H2-valor-7",
+      "group": "centavos",
+      "expected": [
+        "caucao_acima"
+      ],
+      "ids": [],
+      "reason": "sem_evidencia"
+    },
+    {
+      "id": "H2-valor-9",
+      "group": "centavos",
+      "expected": [
+        "caucao_acima"
+      ],
+      "ids": [],
+      "reason": "sem_evidencia"
+    },
+    {
+      "id": "H2-valor-11",
+      "group": "centavos",
+      "expected": [
+        "caucao_acima"
+      ],
+      "ids": [],
+      "reason": "sem_evidencia"
+    },
+    {
+      "id": "H2-valor-13",
+      "group": "centavos",
+      "expected": [
+        "caucao_acima"
+      ],
+      "ids": [],
+      "reason": "sem_evidencia"
+    },
+    {
+      "id": "H2-valor-15",
+      "group": "centavos",
+      "expected": [
+        "caucao_acima"
+      ],
+      "ids": [],
+      "reason": "sem_evidencia"
+    },
+    {
+      "id": "H2-valor-17",
+      "group": "centavos",
+      "expected": [
+        "caucao_acima"
+      ],
+      "ids": [],
+      "reason": "sem_evidencia"
+    },
+    {
+      "id": "H2-valor-19",
+      "group": "centavos",
+      "expected": [
+        "caucao_acima"
+      ],
+      "ids": [],
+      "reason": "sem_evidencia"
+    },
+    {
+      "id": "H2-mult-2",
+      "group": "multiplo",
+      "expected": [
+        "caucao_acima"
+      ],
+      "ids": [],
+      "reason": "sem_evidencia"
+    },
+    {
+      "id": "H2-mult-3",
+      "group": "multiplo",
+      "expected": [
+        "caucao_acima"
+      ],
+      "ids": [],
+      "reason": "sem_evidencia"
+    },
+    {
+      "id": "H2-mult-7",
+      "group": "multiplo",
+      "expected": [
+        "caucao_acima"
+      ],
+      "ids": [],
+      "reason": "sem_evidencia"
+    },
+    {
+      "id": "H2-mult-8",
+      "group": "multiplo",
+      "expected": [
+        "caucao_acima"
+      ],
+      "ids": [],
+      "reason": "sem_evidencia"
+    },
+    {
+      "id": "H2-gar-2",
+      "group": "modalidades",
+      "expected": [
+        "garantias_juntas"
+      ],
+      "ids": [],
+      "reason": "sem_evidencia"
+    },
+    {
+      "id": "H2-gar-22",
+      "group": "modalidades",
+      "expected": [],
+      "ids": [
+        "garantias_juntas"
+      ],
+      "reason": null
+    },
+    {
+      "id": "H2-ambas",
+      "group": "composicao",
+      "expected": [
+        "caucao_acima",
+        "garantias_juntas"
+      ],
+      "ids": [
+        "garantias_juntas"
+      ],
+      "reason": null
+    },
+    {
+      "id": "H2-foco-garantia",
+      "group": "foco",
+      "expected": [
+        "garantias_juntas"
+      ],
+      "ids": [],
+      "reason": "fora_do_escopo"
+    },
+    {
+      "id": "H2-foco-informal",
+      "group": "foco",
+      "expected": [
+        "caucao_acima"
+      ],
+      "ids": [],
+      "reason": "sem_evidencia"
+    }
+  ]
+}
